@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "ForPEAT Geist";
+  src: url("Geist%5Bwght%5D.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ForPEAT Inconsolata";
+  src: url("Inconsolata%5Bwght%5D.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+:root {
+  --peat: #473c0e;
+  --peat-deep: #30290b;
+  --peat-teal: #5cb8bc;
+  --peat-green: #acbf5c;
+  --peat-cream: #f8f6e7;
+  --peat-paper: #fffef9;
+  --peat-muted: #716b53;
+  --peat-line: #e6e1cc;
+  --bs-body-font-family: "ForPEAT Geist", Geist, sans-serif;
+  --bs-body-color: var(--peat);
+  --bs-body-bg: var(--peat-cream);
+  --bs-primary: #518f78;
+  --bs-link-color: #347d80;
+  --bs-link-hover-color: var(--peat);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--peat-cream);
+  color: var(--peat);
+  font-family: "ForPEAT Geist", Geist, sans-serif;
+  line-height: 1.65;
+}
+
+#quarto-content {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.25rem clamp(1rem, 3vw, 2.5rem) 4rem;
+}
+
+.forpeat-masthead {
+  background: var(--peat-paper);
+  border: 1px solid var(--peat-line);
+  border-top: 5px solid var(--peat-teal);
+  border-radius: 14px;
+  box-shadow: 0 8px 26px rgb(71 60 14 / 7%);
+  margin: 0 auto 2rem;
+  max-width: 1180px;
+  padding: 1.1rem clamp(1rem, 3vw, 2rem);
+}
+.forpeat-brand-row { align-items: center; display: flex; gap: 1rem; justify-content: space-between; }
+.forpeat-logo { display: block; height: auto; max-width: min(250px, 62vw); width: 230px; }
+.forpeat-project-note {
+  color: var(--peat-muted);
+  font-family: "ForPEAT Inconsolata", monospace;
+  font-size: .82rem;
+  letter-spacing: .015em;
+  line-height: 1.45;
+  max-width: 490px;
+  text-align: right;
+}
+.forpeat-report-title {
+  align-items: end;
+  border-top: 1px solid var(--peat-line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.2rem;
+  justify-content: space-between;
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+.forpeat-report-title h1 { color: var(--peat); font-size: clamp(1.7rem, 3vw, 2.35rem); font-weight: 720; margin: 0; }
+.forpeat-report-title p { color: var(--peat-muted); margin: .25rem 0 0; }
+.forpeat-badge {
+  background: #f0eedb;
+  border: 1px solid #dcd7bc;
+  border-radius: 999px;
+  color: var(--peat);
+  font-family: "ForPEAT Inconsolata", monospace;
+  font-size: .77rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  padding: .4rem .8rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+h1, h2, h3, h4 { color: var(--peat); font-weight: 680; letter-spacing: -.025em; }
+h2 {
+  border-bottom: 1px solid var(--peat-line);
+  margin-top: 2.65rem;
+  padding-bottom: .55rem;
+}
+h3 { margin-top: 1.7rem; }
+p, li { color: #4f482f; }
+a { color: #347d80; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--peat); }
+.callout, .alert { border-radius: 10px; }
+.callout-important { border-left-color: var(--peat-green) !important; }
+.callout-important .callout-header { background: #f1f0dc; }
+.table { --bs-table-bg: var(--peat-paper); --bs-table-color: var(--peat); --bs-table-border-color: var(--peat-line); }
+.table thead th { background: #eeecd9; color: var(--peat); font-weight: 650; }
+.table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-bg-type: #fbfaf1; }
+pre, code, .forpeat-project-note, .forpeat-badge { font-family: "ForPEAT Inconsolata", monospace; }
+pre { background: var(--peat-paper); border: 1px solid var(--peat-line); border-radius: 8px; padding: 1rem; }
+img { max-width: 100%; }
+figure { margin: 1.25rem 0 2rem; }
+figcaption, .figure-caption { color: var(--peat-muted); }
+.forpeat-footer {
+  align-items: center;
+  border-top: 1px solid var(--peat-line);
+  color: var(--peat-muted);
+  display: flex;
+  gap: 1.1rem;
+  margin: 3rem auto 0;
+  max-width: 1180px;
+  padding: 1.25rem clamp(1rem, 3vw, 2.5rem) 2rem;
+}
+.forpeat-footer img { border: 1px solid var(--peat-line); border-radius: 4px; flex: 0 0 auto; width: 72px; }
+.forpeat-footer p { color: var(--peat-muted); font-size: .78rem; line-height: 1.5; margin: 0; }
+.forpeat-footer a { font-weight: 650; }
+.forpeat-downloads li { margin: .25rem 0; }
+@media (max-width: 620px) {
+  .forpeat-brand-row { align-items: flex-start; flex-direction: column; }
+  .forpeat-project-note { text-align: left; }
+  .forpeat-footer { align-items: flex-start; }
+}
+@media print {
+  body { background: white; }
+  .forpeat-masthead { box-shadow: none; }
+  h2 { break-after: avoid; }
+  figure, table { break-inside: avoid; }
+}

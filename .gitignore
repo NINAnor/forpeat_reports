@@ -1,0 +1,29 @@
+# This repository is a public-report site. Deny everything by default.
+*
+!.gitignore
+!README.md
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
+!public/
+
+# Only generated HTML and approved aggregate downloads are publishable.
+public/*
+!public/index.html
+!public/*.html
+!public/*_summary.csv
+!public/*_counts.csv
+!public/*_overlap.csv
+!public/*_phenology_matrix.csv
+
+# Assets needed by the landing page; report HTML embeds its own styles/assets.
+!public/assets/
+public/assets/*
+!public/assets/forpeat.css
+!public/assets/forpeat-logo.svg
+!public/assets/europe.svg
+!public/assets/Geist\[wght\].woff2
+!public/assets/Inconsolata\[wght\].woff2
+
+# Raw tables, RDS datasets, species lists, scripts, coverage exports, and
+# local/configuration files are ignored unless deliberately forced into Git.
