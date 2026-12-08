@@ -15,6 +15,7 @@ public/*
 !public/*_counts.csv
 !public/*_overlap.csv
 !public/*_phenology_matrix.csv
+!public/*_species_list.txt
 
 # Assets needed by the landing page; report HTML embeds its own styles/assets.
 !public/assets/

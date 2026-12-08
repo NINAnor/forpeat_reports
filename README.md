@@ -7,13 +7,15 @@ index links to each living lab report; results are not pooled across countries.
 ## What is published
 
 The `public/` folder contains the index, self-contained country HTML reports,
-ForPEAT branding assets for the index, and approved aggregate CSV downloads
-(species summaries, detection counts, list overlap, and phenology matrices).
+ForPEAT branding assets for the index, approved aggregate CSV downloads
+(species summaries, detection counts, list overlap, and phenology matrices),
+and the supplied country species lists linked from each report.
 
 The reports are preliminary and unvalidated. Review HTML and CSV outputs before
-publication. Raw BirdNET tables, country RDS datasets, source species lists,
-analysis scripts, and coverage exports are intentionally excluded. Coverage
-exports can contain recorder identifiers and source paths.
+publication. Raw BirdNET tables, country RDS datasets, analysis scripts, and
+coverage exports are intentionally excluded. Coverage exports can contain
+recorder identifiers and source paths. Downloadable species lists are the
+country-level text files intended for comparison in the reports.
 
 The root `.gitignore` denies files by default and allowlists the site outputs,
 workflow, and this README. This is a publishing guardrail, not a security
