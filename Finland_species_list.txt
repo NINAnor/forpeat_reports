@@ -1,0 +1,20 @@
+Motacilla alba_White Wagtail
+Phylloscopus trochilus_Willow Warbler
+Dryocopus martius_Black Woodpecker
+Surnia ulula_Northern Hawk-Owl
+Grus grus_Common Crane
+Cuculus canorus_Common Cuckoo
+Dendrocopos major_Great Spotted Woodpecker
+Turdus philomelos_Song Thrush
+Anthus trivialis_Tree Pipit
+Tringa ochropus_Green Sandpiper
+Turdus merula_Common Blackbird
+Fringilla coelebs_Eurasian Chaffinch
+Troglodytes troglodytes_Eurasian Wren
+Prunella modularis_Dunnock
+Columba palumbus_Common Wood Pigeon
+Parus major_Great Tit
+Tringa nebularia_Common Greenshank
+Curruca communis_Common Whitethroat
+Phylloscopus collybita_Common Chiffchaff
+Pyrrhula pyrrhula_Eurasian Bullfinch

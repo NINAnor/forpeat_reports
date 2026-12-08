@@ -2310,7 +2310,6 @@ figure, table { break-inside: avoid; }
   <li><a href="#data-coverage" id="toc-data-coverage" class="nav-link active" data-scroll-target="#data-coverage">Data coverage</a></li>
   <li><a href="#species-richness" id="toc-species-richness" class="nav-link" data-scroll-target="#species-richness">Species richness</a></li>
   <li><a href="#most-frequently-detected-species" id="toc-most-frequently-detected-species" class="nav-link" data-scroll-target="#most-frequently-detected-species">Most frequently detected species</a></li>
-  <li><a href="#comparison-with-the-supplied-species-list" id="toc-comparison-with-the-supplied-species-list" class="nav-link" data-scroll-target="#comparison-with-the-supplied-species-list">Comparison with the supplied species list</a></li>
   <li><a href="#phenology-matrix" id="toc-phenology-matrix" class="nav-link" data-scroll-target="#phenology-matrix">Phenology matrix</a></li>
   <li><a href="#full-detection-table" id="toc-full-detection-table" class="nav-link" data-scroll-target="#full-detection-table">Full detection table</a></li>
   <li><a href="#downloads" id="toc-downloads" class="nav-link" data-scroll-target="#downloads">Downloads</a></li>
@@ -2358,7 +2357,7 @@ Living Lab 8 · Preliminary country report · Generated 08 December 2026
 <span class="forpeat-badge">Preliminary · Unvalidated</span>
 </div>
 </header>
-<p>All summaries and rankings below use only the raw data for this living lab.</p>
+<p>All summaries and rankings below use only the raw data for this living lab. <strong>NOTE</strong> that none of the data has been checked yet!</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -2369,7 +2368,7 @@ Living Lab 8 · Preliminary country report · Generated 08 December 2026
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>These are automated BirdNET detections, not confirmed species records. A confidence threshold <strong>strictly greater than 0.8</strong> is a filtering choice, not validation. Counts represent selection-table rows, not individual birds or independent vocalisations. Differences in recording effort affect detection counts. Folder 10 is excluded.</p>
+<p>These are automated BirdNET detections, not confirmed species records. We chose a BirdNET confidence threshold of over 0.8.</p>
 </div>
 </div>
 <section id="data-coverage" class="level1">
@@ -2388,7 +2387,7 @@ Living Lab 8 · Preliminary country report · Generated 08 December 2026
 <td style="text-align: left;">Unavailable</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Recorders represented</td>
+<td style="text-align: left;">Number of recorders in the Living Lab</td>
 <td style="text-align: left;">Unavailable</td>
 </tr>
 <tr class="odd">
@@ -2397,10 +2396,11 @@ Living Lab 8 · Preliminary country report · Generated 08 December 2026
 </tr>
 </tbody>
 </table>
-<p>Recording time assumes five minutes per unique recording path. Recorder counts and date range are inferred from recordings with BirdNET detections, so they may undercount actual deployment if recordings had no detections.</p>
+<p>Recording time assumes five minutes per file. Recorder counts and date range are inferred from recordings with BirdNET detections, so they may undercount actual deployment if recordings had no detections.</p>
 </section>
 <section id="species-richness" class="level1">
 <h1>Species richness</h1>
+<p>In the figure below, we compare the number of species deetected (without filter, and with a filter &gt;0.8 BirdNET confidence) to the species list that we received from each Living Lab.</p>
 <div class="cell">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
@@ -2427,23 +2427,20 @@ Living Lab 8 · Preliminary country report · Generated 08 December 2026
 </table>
 </div>
 </div>
-<p>Detected richness counts unique BirdNET species codes; supplied-list richness counts unique scientific names. These are count comparisons, not automatically species-level overlap. “All confidence” includes every row exported by BirdNET, potentially subject to an upstream detection threshold.</p>
+<p>Estimated species richness using BirdNET detections unique BirdNET.</p>
 </section>
 <section id="most-frequently-detected-species" class="level1">
 <h1>Most frequently detected species</h1>
-</section>
-<section id="comparison-with-the-supplied-species-list" class="level1">
-<h1>Comparison with the supplied species list</h1>
-<p>Matching uses trimmed, case-insensitive common names and an unambiguous common-name-to-scientific-name crosswalk from the supplied lists. No taxonomic synonyms or fuzzy matches are applied. Names without an unambiguous mapping are <strong>unresolved</strong>, not classified as outside the list. For scientific-name-only lists, overlap is necessarily limited by this crosswalk. “No matched detection” is not evidence of absence.</p>
-<p><strong>No species list available.</strong></p>
+<p>Below is a figure displaying the 25 species the most “heard” by BirdNET. In blue are the number of detections unfiltered per species. In green are the number of detection filtered (confidence threshold &gt;0.8) per species.</p>
 </section>
 <section id="phenology-matrix" class="level1">
 <h1>Phenology matrix</h1>
-<p>Each tile is the number of BirdNET detection rows for a species and time bin. This plot includes detections with <strong>Confidence &lt; 0.8</strong>; species are ranked separately within this country using that same subset. Weeks begin on Monday. Recording timestamps have no timezone in the filename, so they are treated as recorded clock time without timezone conversion; <code>Begin Time (s)</code> is added to the filename time.</p>
+<p>Below is a matrix displaying the phenology of vocalisations for the top 15 detected species. Each tile in the matrice represent the number of vocalisations (different from the species abundance!).</p>
 <p>No detections below 0.8 confidence are available for this living lab.</p>
 </section>
 <section id="full-detection-table" class="level1">
 <h1>Full detection table</h1>
+<p>Below is the full list of species detected by BirdNET, without any filtering.</p>
 <div class="cell">
 <div class="cell-output-display">
 <table class="caption-top">
@@ -2496,7 +2493,6 @@ Living Lab 8 · Preliminary country report · Generated 08 December 2026
 </section>
 <section id="reproducibility" class="level1">
 <h1>Reproducibility</h1>
-<p>Each <code>reports/data/</code> RDS contains the raw country dataset. Regenerate reports with <code>Rscript render_reports.R</code>.</p>
 <div class="cell">
 <div class="cell-output cell-output-stdout">
 <pre><code>R version 4.6.2 (2026-10-29)
