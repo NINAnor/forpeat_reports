@@ -36,6 +36,9 @@ git -C ../forpeat_reports status --short
 git -C ../forpeat_reports diff --cached --check -- . ':(exclude)public/*.html'
 ```
 
-Commit and push approved changes to `main` to trigger deployment. In the GitHub
-repository, set **Settings → Pages → Build and deployment → Source** to
-**GitHub Actions**. The first successful workflow run publishes the site.
+Commit and push approved changes to `main` to trigger deployment. The workflow
+publishes the contents of `public/` to the `gh-pages` branch, following the
+deployment pattern used by the NINAnor data-management handbook. After its first
+successful run creates that branch, configure **Settings → Pages → Build and
+deployment → Source** as **Deploy from a branch**, select `gh-pages` and `/(root)`.
+The site URL will be <https://ninanor.github.io/forpeat_reports/>.
